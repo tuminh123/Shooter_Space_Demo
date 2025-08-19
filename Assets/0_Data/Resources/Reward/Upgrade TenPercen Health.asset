@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b33dc7a9813ecd4aabf5451c1dffd22, type: 3}
+  m_Name: Upgrade TenPercen Health
+  m_EditorClassIdentifier: 
+  rewardType: 4
+  shipCtrl: {fileID: 7785127664050654468, guid: 9ab2de0ea8c1f5f4e83d8d8dfb00ad26, type: 3}
+  icon: {fileID: 21300000, guid: aee9c06ba908a8f4380342d199f46131, type: 3}
+  description: 'Upgrade ten percen health for player. '
